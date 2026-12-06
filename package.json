@@ -18,7 +18,7 @@
     "@mui/material": "^5.14.20",
     "@types/sha1": "^1.1.5",
     "hes-js": "github:digital-sound-antiques/hes-js#9b9d20cd1b445e3376bea7e8c6b8a052e80a2386",
-    "libkss-js": "^3.1.1",
+    "libkss-js": "^3.1.2",
     "md5": "^2.3.0",
     "mgsc-js": "^2.0.0",
     "mgsrc-js": "^2.0.0",
